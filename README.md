@@ -1,81 +1,116 @@
 
 <div align="center">
 
-# Alcatord
+# ALCATORD
 
-### Developer • Technology Enthusiast • Engineer in Progress
+### SOFTWARE • ENGINEERING • TECHNOLOGY
 
-**I don't just use technology. I take it apart, understand it, and build with it.**
+**I take things apart to understand how they work. Then I build something of my own.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Alcatord)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alcatordax/)
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
+<br>
+
+[![Website](https://img.shields.io/badge/WEBSITE-Visit_My_Site-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alcatord.vercel.app/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@alcatordax-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alcatordax/)
+[![Discord](https://img.shields.io/badge/DISCORD-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
 
 </div>
 
 ---
 
-## `whoami`
+## `01 / ABOUT`
 
-I'm an independent developer driven by curiosity and a passion for understanding how technology works.
+I'm an independent developer driven by curiosity and a constant desire to understand how things work.
 
-My interests go beyond software development. I enjoy exploring electronics, experimenting with hardware, studying computer systems, and understanding the science behind the technologies we use every day.
+My interests cover several fields, from software development and cybersecurity to electronics, physics and engineering.
 
-I believe in learning through experimentation, building practical projects, making mistakes, and figuring out how things work from the inside out.
+I enjoy experimenting with hardware, writing software, exploring computer systems and turning ideas into practical projects.
 
-I'm constantly exploring new ideas and developing my skills across different technical fields.
+I don't want to limit myself to using technology. I want to understand its foundations, explore its possibilities and build things that are useful.
 
----
-
-## `areas_of_interest`
-
-| Field | Interests |
-|:--|:--|
-| Software Development | Python, scripting, automation, software tools |
-| Cybersecurity | OSINT, hashing, security research |
-| Networking | Network scanning, protocols, infrastructure |
-| Electronics | Circuits, soldering, embedded systems |
-| Engineering | Mechanical, electrical and computer engineering |
-| Science | Physics, astronomy and applied science |
-| Technology | Linux, hardware, systems and experimentation |
+Currently learning, experimenting and developing new ideas.
 
 ---
 
-## `featured_projects`
+## `02 / INTERESTS`
 
-A collection of tools, experiments and development projects.
+<details>
+<summary><b>Software Development</b></summary>
+
+- Python programming
+- Software tools and utilities
+- Automation and scripting
+- Exploring programming languages and architectures
+
+</details>
+
+<details>
+<summary><b>Cybersecurity & Networking</b></summary>
+
+- Open Source Intelligence (OSINT)
+- Hashing and cryptographic concepts
+- Network scanning and analysis
+- Linux and system exploration
+- Understanding network protocols
+
+</details>
+
+<details>
+<summary><b>Electronics & Hardware</b></summary>
+
+- Electronic circuits and components
+- Soldering and hardware repair
+- Microcontrollers and embedded systems
+- Robotics and automation
+- Power supplies and electronic experimentation
+
+</details>
+
+<details>
+<summary><b>Science & Engineering</b></summary>
+
+- Physics and astronomy
+- Mechanical and electrical engineering
+- Computer engineering
+- Applied science and experimental projects
+
+</details>
+
+---
+
+## `03 / PROJECTS`
+
+A selection of my development projects and experiments.
 
 | Project | Description |
-|:--|:--|
-| [Netscout](https://github.com/Alcatord) | Network exploration and scanning |
-| [Web-Scraper](https://github.com/Alcatord) | Web scraping with Python |
-| [OSINT Email Tool](https://github.com/Alcatord) | Email-related OSINT experimentation |
-| [OSINT Toolkit](https://github.com/Alcatord) | Tools for open-source intelligence |
-| [OSINT Toolkit Upgrade](https://github.com/Alcatord) | An upgraded version of my OSINT toolkit |
-| [Python Hash Tool](https://github.com/Alcatord) | Hashing and hash analysis experiments |
+|---|---|
+| **Netscout** | Network scanning and exploration tool. |
+| **Web-Scraper** | Python-based web scraping project. |
+| **OSINT Email Tool** | Email-related OSINT experimentation. |
+| **OSINT Toolkit** | A collection of tools for open-source intelligence. |
+| **OSINT Toolkit Upgrade** | An improved iteration of the OSINT toolkit. |
+| **Python Hash Tool** | Hash generation and analysis experiments. |
 
-More projects and experiments are in progress.
+More projects, experiments and ideas are continuously evolving.
 
 ---
 
-## `tech_stack`
+## `04 / TECHNOLOGIES`
 
 <div align="center">
 
-### Programming & Development
+**PROGRAMMING**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
-### Systems & Security
+**SYSTEMS & DEVELOPMENT**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### Hardware & Electronics
+**HARDWARE & EMBEDDED**
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
@@ -84,53 +119,62 @@ More projects and experiments are in progress.
 
 ---
 
-## `beyond_the_code`
+## `05 / BEYOND SOFTWARE`
 
-Technology isn't limited to a screen.
+Technology is much bigger than programming.
 
-I'm also interested in:
+Some of the things I enjoy exploring outside software development:
 
-- Understanding electronic circuits and designing hardware experiments.
-- Building small robotics and embedded systems projects.
-- Exploring physics, astronomy and engineering concepts.
-- Learning how operating systems and computer networks work.
-- Turning ideas into practical experiments and functional prototypes.
+- Building electronic circuits and experimenting with components.
+- Working with motors, sensors and microcontrollers.
+- Exploring robotics and embedded systems.
+- Studying physics, astronomy and scientific phenomena.
+- Understanding how machines and electrical systems operate.
+- Experimenting with ideas that combine software and hardware.
 
-The goal is not simply to know how to use tools, but to understand the principles behind them.
+The interesting part is where different fields meet.
 
 ---
 
-## `community`
+## `06 / COMMUNITY`
 
-### More than just code.
+### A place for technology, gaming and everything in between.
 
-I run a Discord community for people interested in technology and everything around it.
+I run a Discord server built around different interests, bringing together technology enthusiasts, developers, gamers and people who simply enjoy sharing ideas.
 
-A place to:
+**What you'll find there:**
 
-- Discuss technology, programming and engineering.
-- Share projects, experiments and ideas.
-- Explore cybersecurity and computer systems.
-- Play games and hang out.
-- Join occasional streams and live sessions.
+- Technology and software development discussions.
+- Electronics, engineering and hardware projects.
+- Cybersecurity and networking topics.
+- Gaming and casual conversations.
+- Occasional live streams and shared experiences.
+
+Whether you're here to discuss a technical project, play something or just hang out, you're welcome.
 
 <div align="center">
 
-[![Join Discord](https://img.shields.io/badge/ENTER_THE_SERVER-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
+[![Discord Server](https://img.shields.io/badge/JOIN_THE_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
 
 </div>
 
 ---
 
-## `find_me`
+## `07 / ELSEWHERE`
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ALCATORD-181717?style=for-the-badge&logo=github)](https://github.com/Alcatord)
+<a href="https://alcatord.vercel.app/">
+<img src="https://img.shields.io/badge/PERSONAL_WEBSITE-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
-[![Instagram](https://img.shields.io/badge/Instagram-@alcatordax-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alcatordax/)
+<a href="https://www.instagram.com/alcatordax/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
-[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
+<a href="https://discord.gg/7yZsYeyuyf">
+<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+</a>
 
 </div>
 
@@ -138,8 +182,8 @@ A place to:
 
 <div align="center">
 
-### `BUILD • EXPLORE • EXPERIMENT • REPEAT`
+### BUILD. EXPLORE. EXPERIMENT. REPEAT.
 
-*Curiosity is the starting point. Engineering is the process.*
+*Understand the system. Challenge the limits. Create something meaningful.*
 
 </div>
