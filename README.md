@@ -1,83 +1,145 @@
 
 <div align="center">
 
-# ALCATORD
+# Alcatord
 
-### Independent Developer | Cybersecurity Enthusiast | Engineering
+### Developer • Technology Enthusiast • Engineer in Progress
 
-*Building things. Breaking things. Understanding how they work.*
+**I don't just use technology. I take it apart, understand it, and build with it.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Alcatord-181717?style=for-the-badge&logo=github)](https://github.com/Alcatord)
-[![Website](https://img.shields.io/badge/Website-Visit-0A0A0A?style=for-the-badge&logo=vercel)](https://alcatord.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Alcatord)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alcatordax/)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
 
 </div>
 
 ---
 
-## `$ whoami`
+## `whoami`
 
-I'm an independent developer interested in understanding technology from the inside out.
+I'm an independent developer driven by curiosity and a passion for understanding how technology works.
 
-My interests extend beyond software. I enjoy exploring how systems work, experimenting with electronics, studying cybersecurity, and building practical tools.
+My interests go beyond software development. I enjoy exploring electronics, experimenting with hardware, studying computer systems, and understanding the science behind the technologies we use every day.
 
-I believe the best way to understand something is to build it, experiment with it, and learn from the process.
+I believe in learning through experimentation, building practical projects, making mistakes, and figuring out how things work from the inside out.
 
-## `$ interests`
+I'm constantly exploring new ideas and developing my skills across different technical fields.
 
-- **Software Development** — Python, automation and building useful tools.
-- **Cybersecurity** — Network security, OSINT, hashing and system analysis.
-- **Networking** — Network scanning, protocols and infrastructure.
-- **Electronics** — Circuits, embedded systems and hardware experimentation.
-- **Engineering** — Exploring mechanical, electrical and computer engineering.
+---
 
-## `$ projects`
+## `areas_of_interest`
 
-Some of my projects and experiments:
+| Field | Interests |
+|:--|:--|
+| Software Development | Python, scripting, automation, software tools |
+| Cybersecurity | OSINT, hashing, security research |
+| Networking | Network scanning, protocols, infrastructure |
+| Electronics | Circuits, soldering, embedded systems |
+| Engineering | Mechanical, electrical and computer engineering |
+| Science | Physics, astronomy and applied science |
+| Technology | Linux, hardware, systems and experimentation |
+
+---
+
+## `featured_projects`
+
+A collection of tools, experiments and development projects.
 
 | Project | Description |
 |:--|:--|
-| [Netscout](https://github.com/Alcatord) | Network and device scanning, open ports and services. |
-| [Web-Scraper](https://github.com/Alcatord) | Lightweight web scraping using Python's standard library. |
-| [OSINT Email Tool](https://github.com/Alcatord) | An experimental email OSINT tool. |
-| [OSINT Toolkit](https://github.com/Alcatord) | A toolkit for gathering information from public sources. |
-| [Python Hash Tool](https://github.com/Alcatord) | Educational hashing and hash analysis tool. |
+| [Netscout](https://github.com/Alcatord) | Network exploration and scanning |
+| [Web-Scraper](https://github.com/Alcatord) | Web scraping with Python |
+| [OSINT Email Tool](https://github.com/Alcatord) | Email-related OSINT experimentation |
+| [OSINT Toolkit](https://github.com/Alcatord) | Tools for open-source intelligence |
+| [OSINT Toolkit Upgrade](https://github.com/Alcatord) | An upgraded version of my OSINT toolkit |
+| [Python Hash Tool](https://github.com/Alcatord) | Hashing and hash analysis experiments |
 
-> More experiments and projects are in development.
+More projects and experiments are in progress.
 
-## `$ technologies`
+---
+
+## `tech_stack`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-0078D4?style=flat-square&logo=cisco&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+### Programming & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+### Systems & Security
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### Hardware & Electronics
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
 </div>
 
-## `$ philosophy`
+---
 
-I don't want to simply use technology.
+## `beyond_the_code`
 
-I want to understand it, experiment with it, and eventually build something meaningful with it.
+Technology isn't limited to a screen.
 
-Every project is another experiment. Every mistake is another thing understood.
+I'm also interested in:
+
+- Understanding electronic circuits and designing hardware experiments.
+- Building small robotics and embedded systems projects.
+- Exploring physics, astronomy and engineering concepts.
+- Learning how operating systems and computer networks work.
+- Turning ideas into practical experiments and functional prototypes.
+
+The goal is not simply to know how to use tools, but to understand the principles behind them.
+
+---
+
+## `community`
+
+### More than just code.
+
+I run a Discord community for people interested in technology and everything around it.
+
+A place to:
+
+- Discuss technology, programming and engineering.
+- Share projects, experiments and ideas.
+- Explore cybersecurity and computer systems.
+- Play games and hang out.
+- Join occasional streams and live sessions.
+
+<div align="center">
+
+[![Join Discord](https://img.shields.io/badge/ENTER_THE_SERVER-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
+
+</div>
+
+---
+
+## `find_me`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-ALCATORD-181717?style=for-the-badge&logo=github)](https://github.com/Alcatord)
+
+[![Instagram](https://img.shields.io/badge/Instagram-@alcatordax-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alcatordax/)
+
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7yZsYeyuyf)
+
+</div>
 
 ---
 
 <div align="center">
 
-### Find me around the internet
+### `BUILD • EXPLORE • EXPERIMENT • REPEAT`
 
-[Instagram](https://www.instagram.com/alcatordax) ·
-[X](https://x.com/Alcatord) ·
-[YouTube](https://www.youtube.com/@Mr.Alcatord) ·
-[Website](https://alcatord.vercel.app/)
-
-<br>
-
-*Stay curious. Keep building.*
+*Curiosity is the starting point. Engineering is the process.*
 
 </div>
