@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ALCATORD
+# Alcatord
 
 ### SOFTWARE • ENGINEERING • TECHNOLOGY
 
